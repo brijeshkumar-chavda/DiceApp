@@ -1,3 +1,4 @@
+import 'package:dice_app/dice_roller.dart';
 import 'package:flutter/material.dart';
 import 'package:dice_app/styled_text.dart';
 
@@ -25,7 +26,7 @@ class GradientContainer extends StatelessWidget {
           end: endAlignment,
         ),
       ),
-      child: Center(child: StyledText("Hello World!")),
+      child: Center(child: DiceRoller()),
     );
   }
 }
